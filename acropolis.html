@@ -1,0 +1,123 @@
+<input type="checkbox" id="menu-toggle"/>
+<label for="menu-toggle"><i class="fas fa-times"></i>
+  <i class="fas fa-bars"></i>
+</label>
+<div
+  <summary></summary>
+  <nav class="menu">
+    <a href="#link">Home</a>
+    <a href="#link">Work</a>
+    <a href="#link">Links</a>
+    <a href="#link">Contact</a>
+    <a href="#link">About</a>
+  <nav
+<nav class="main-menu">
+  <a class="menu-item" href="#where">
+    <span class="mi-icon">📍</span>
+    <span class="mi-text">Où nous sommes</span>
+  </a>
+  <a class="menu-item" href="#instagram">
+    <span class="mi-icon">📸</span>
+    <span class="mi-text">Instagram</span>
+  </a>
+  <a class="menu-item" href="#facebook">
+    <span class="mi-icon">👥</span>
+    <span class="mi-text">Facebook</span>
+  </a>
+  <a class="menu-item" href="#contact">
+    <span class="mi-icon">✉️</span>
+    <span class="mi-text">Contact form</span>
+  </a>
+  <a class="menu-item" href="#community">
+    <span class="mi-icon">🧑‍⚕️</span>
+    <span class="mi-text">Community</span>
+  </a>
+  <!-- underline animated -->
+  <span class="menu-underline"></span>
+</nav>
+
+  height: 0;
+  width: fit-content;
+  border-radius: var(--cornerRad);
+  background-color: var(--primColor);
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.2);
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  animation: closeMenu 300ms ease-in-out forwards;
+}
+.menu a {
+  padding: 12px 24px;
+  margin: 0 16px;
+  color: var(--secoColor);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  text-align: center;
+  transition: filter 200ms linear 0s;
+}
+.menu a:nth-of-type(1) {
+  padding-top: 24px;
+}
+.menu a:nth-last-of-type(1) {
+  border-bottom: none;
+}
+.menu a:hover {
+  filter: brightness(200%);
+}
+details::before {
+  content: "← Click This Button";
+  color: var(--secoColor);
+  position: absolute;
+  margin-left: 80px;
+  padding: 10px 10px;
+  opacity: 0.4;
+}
+details[open]::before {
+  animation: fadeMe 300ms linear forwards;
+}
+@keyframes menuAnim {
+  0% {
+    height: 0;
+  }
+  100% {
+    height: 312px;
+  }
+}
+@keyframes fadeMe {
+  0% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+</div>
+<div class="page-content-wrapper">
+  <div class="page-content">
+    <img src="https://jeffsum.com/images/jeff_1.jpg"/>
+            <p>hi</p>
+    <img src="https://jeffsum.com/images/jeff_2.jpg"/><p>Life finds a way. God help us, we're in the hands of engineers. Life finds a way. Forget the fat lady! You're obsessed with the fat lady! Drive us out of here! You really think you can fly that thing? Yeah, but your scientists were so preoccupied with whether or not they could, they didn't stop to think if they should.</p><p>Just my luck, no ice. They're using our own satellites against us. And the clock is ticking. Life finds a way. Is this my espresso machine? Wh-what is-h-how did you get my espresso machine? You really think you can fly that thing? Forget the fat lady! You're obsessed with the fat lady! Drive us out of here!</p>
+    <img src="https://jeffsum.com/images/jeff_3.jpg"/>
+    <p>Yeah, but John, if The Pirates of the Caribbean breaks down, the pirates don’t eat the tourists. Life finds a way. Did he just throw my cat out of the window? I was part of something special. They're using our own satellites against us. And the clock is ticking.</p><p>God creates dinosaurs. God destroys dinosaurs. God creates Man. Man destroys God. Man creates Dinosaurs. Checkmate... Jaguar shark! So tell me - does it really exist? Did he just throw my cat out of the window? My dad once told me, laugh and the world laughs with you, Cry, and I'll give you something to cry about you little bastard!</p>
+    <p>Yeah, but your scientists were so preoccupied with whether or not they could, they didn't stop to think if they should. So you two dig up, dig up dinosaurs? Must go faster. I was part of something special. Must go faster... go, go, go, go, go! God help us, we're in the hands of engineers.</p>
+    <p>They're using our own satellites against us. And the clock is ticking. Is this my espresso machine? Wh-what is-h-how did you get my espresso machine? God help us, we're in the hands of engineers. So you two dig up, dig up dinosaurs? Forget the fat lady! You're obsessed with the fat lady! Drive us out of here!</p>
+    <p>Did he just throw my cat out of the window? Life finds a way. Checkmate... My dad once told me, laugh and the world laughs with you, Cry, and I'll give you something to cry about you little bastard! I was part of something special. Checkmate... Is this my espresso machine? Wh-what is-h-how did you get my espresso machine?</p><p>Jaguar shark! So tell me - does it really exist? God help us, we're in the hands of engineers. You know what? It is beets. I've crashed into a beet truck. You really think you can fly that thing? My dad once told me, laugh and the world laughs with you, Cry, and I'll give you something to cry about you little bastard!</p><p>Hey, take a look at the earthlings. Goodbye! Forget the fat lady! You're obsessed with the fat lady! Drive us out of here! My dad once told me, laugh and the world laughs with you, Cry, and I'll give you something to cry about you little bastard! We gotta burn the rain forest, dump toxic waste, pollute the air, and rip up the OZONE! 'Cause maybe if we screw up this planet enough, they won't want it anymore!</p>
+          </div>
+
+          <nav>
+  <div class="navicon">
+    <div></div>
+  </div>
+
+  <a>This was</a>
+  <a>Made using</a>
+  <a>The clip-path property</a>
+  <a>Transition in</a>
+  <a>CSS only</a>
+
+</nav>
+</div>
+<div class="menu">I'm a menu</div>
+<a href="https://jeffsum.com/" target="_blank" class="jefflink">Get Yourself Some Jeff</a>
